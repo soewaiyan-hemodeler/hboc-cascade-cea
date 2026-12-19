@@ -1,0 +1,75 @@
+parameter,value,low,high,distribution,dist_param1,dist_param2,category,source,notes
+n_age_init,40,,,fixed,,,setting,Base case,Age of relatives at cascade testing
+n_age_max,100,,,fixed,,,setting,Base case,Lifetime horizon (age 100)
+d_c,0.03,0,0.05,fixed,,,setting,Swedish guidance,3% per year
+d_e,0.03,0,0.05,fixed,,,setting,Swedish guidance,3% per year
+p_inherit,0.5,,,fixed,,,setting,,First-degree relatives
+p_uptake_testing,1,,,fixed,,,setting,,Assumed 100%
+n_wtp,1000000,,,fixed,,,setting,,SEK per QALY
+hr_breast_rrm,0.09,0.02,0.38,lognormal,-2.4079,0.751,hazard_ratio,[40],
+hr_ovarian_rrm,1,,,fixed,,,hazard_ratio,Assumption,
+hr_breast_rrso,0.54,0.37,0.79,lognormal,-0.6162,0.194,hazard_ratio,[18],
+hr_ovarian_rrso,0.28,0.12,0.69,lognormal,-1.2730,0.446,hazard_ratio,[18],
+hr_breast_both,0.05,0.01,0.22,lognormal,-2.9957,0.789,hazard_ratio,[40],
+hr_ovarian_both,0.28,0.12,0.69,lognormal,-1.2730,0.446,hazard_ratio,Assumption,
+p_uptake_rrm,0.42,0.34,0.50,beta,55,76,uptake,[31],
+p_uptake_rrso,0.52,0.42,0.62,beta,46,42,uptake,[31],
+rr_rel_surv,1,0.8,1.2,fixed,,,mortality,,Multiplier on cancer relative survival
+u_dec_bc_y1,0.29,,,beta,68,166,utility,[42],
+u_dec_bc_y2,0.28,,,beta,69,177,utility,Assumption,
+u_dec_bc_y3,0.27,,,beta,70,189,utility,Assumption,
+u_dec_bc_y4,0.26,,,beta,71,202,utility,Assumption,
+u_dec_bc_y5,0.24,,,beta,73,230,utility,Assumption,
+u_dec_bc_y6,0.01,,,beta,95,9412,utility,Assumption,
+u_dec_oc_y1,0.50,,,beta,48,48,utility,[43],
+u_dec_oc_y2,0.35,,,beta,62,115,utility,Assumption,
+u_dec_oc_y3,0.33,,,beta,64,130,utility,Assumption,
+u_dec_oc_y4,0.31,,,beta,66,147,utility,Assumption,
+u_dec_oc_y5,0.30,,,beta,67,156,utility,Assumption,
+u_dec_oc_y6,0.01,,,beta,95,9412,utility,Assumption,
+u_dec_rrm,0.03,,,beta,93,3011,utility,[42],One year in surgery cycle
+u_dec_rrso,0.08,,,beta,88,1015,utility,[44],One year in surgery cycle
+u_dec_knownpos,0.005,,,beta,96,19015,utility,[25],First cycle for positive result
+c_test,4995,,,gamma,,,cost,[47],
+c_counselling,9400,4700,14100,gamma,,,cost,[48],2 sessions (range 1-3)
+c_invitation,11.23874056,,,gamma,,,cost,[60],
+c_rrm,121232,,,gamma,,,cost,[49],With reconstruction
+c_rrso,67458,,,gamma,,,cost,[49],
+c_mammo,730.5181361,,,gamma,,,cost,[60],
+c_mri,3826,,,gamma,,,cost,[50],
+c_bc_y1,109844.9651,,,gamma,,,cost,[53],
+c_bc_y2to5,31745.01455,,,gamma,,,cost,[53],
+c_oc_y1,632324.9475,,,gamma,,,cost,[54],
+c_oc_y2,297603.6548,,,gamma,,,cost,[54],
+c_oc_y3,261413.5898,,,gamma,,,cost,[54],
+c_oc_y4,194260.2593,,,gamma,,,cost,[54],
+c_oc_y5,195482.2998,,,gamma,,,cost,[54],
+c_soc_bc_y1_u65,417920.3738,,,gamma,,,cost_societal,[53],
+c_soc_bc_y2to5_u65,139556.7246,,,gamma,,,cost_societal,[53],
+c_soc_bc_y1_o65,119894.9693,,,gamma,,,cost_societal,[53],
+c_soc_bc_y2to5_o65,27389.31712,,,gamma,,,cost_societal,[53],
+c_soc_oc_y1,886288.5077,,,gamma,,,cost_societal,[54],
+c_soc_oc_y2,636123.5792,,,gamma,,,cost_societal,[54],
+c_soc_oc_y3,515980.8086,,,gamma,,,cost_societal,[54],
+c_soc_oc_y4,367834.1715,,,gamma,,,cost_societal,[54],
+c_soc_oc_y5,343408.0861,,,gamma,,,cost_societal,[54],
+c_pall_bc,50184.04859,,,gamma,,,cost,[55],
+c_pall_oc,94806.25642,,,gamma,,,cost,[55],
+c_pall_sm,2509.94457,,,gamma,,,cost,[56],
+c_hrt_annual,4466.870047,,,gamma,,,cost,[61],Until age 51 after RRSO
+c_prod_rrm,28307.66152,,,fixed,,,cost_societal,Appendix T3,1208 x 0.781 x 30 days
+c_prod_rrso,13210.24204,,,fixed,,,cost_societal,Appendix T3,1208 x 0.781 x 14 days
+n_age_rrm,40,,,fixed,,,age,Guideline,Or model entry if older
+n_age_rrso_BRCA1,40,,,fixed,,,age,Guideline,
+n_age_rrso_BRCA2,45,,,fixed,,,age,Guideline,
+n_age_rrso_RAD51C,50,,,fixed,,,age,Guideline,
+n_age_rrso_RAD51D,50,,,fixed,,,age,Guideline,
+n_age_rrso_BRIP1,50,,,fixed,,,age,Guideline,
+n_age_mri_start,25,,,fixed,,,age,Guideline,Mutation carriers
+n_age_mri_stop,55,,,fixed,,,age,Guideline,
+n_age_mammo_carrier_start,25,,,fixed,,,age,Guideline,
+n_age_mammo_carrier_stop,74,,,fixed,,,age,Guideline,
+n_age_mammo_routine_start,40,,,fixed,,,age,Guideline,Every 2 years
+n_age_mammo_routine_stop,74,,,fixed,,,age,Guideline,
+n_age_hrt_stop,51,,,fixed,,,age,[52],
+p_bc_recurrence,0,,,fixed,,,clinical,Assumption,Annual breast cancer recurrence after year 5 (not modelled in base case)

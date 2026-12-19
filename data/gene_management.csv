@@ -1,0 +1,13 @@
+gene,rrm_offered,rrso_offered,surveillance_if_no_surgery,elevated_breast_risk,elevated_ovarian_risk
+BRCA1,1,1,mri_mammo,1,1
+BRCA2,1,1,mri_mammo,1,1
+PALB2,1,0,mri_mammo,1,1
+TP53,1,0,mri_only,1,0
+CDH1,1,0,mri_mammo,1,0
+PTEN,1,0,mri_mammo,1,0
+RAD51C,0,1,annual_mammo,1,1
+RAD51D,0,1,annual_mammo,1,1
+BRIP1,0,1,annual_mammo,0,1
+ATM,0,0,annual_mammo,1,0
+CHEK2,0,0,annual_mammo,1,0
+BARD1,0,0,annual_mammo,1,0

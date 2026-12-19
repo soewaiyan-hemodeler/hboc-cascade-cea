@@ -1,0 +1,4 @@
+"Strategy","tested","carriers_found","rrm","rrso","breast_cancers","ovarian_cancers","breast_ca_deaths","ovarian_ca_deaths"
+"No testing",0,0,0,0,2807,648,419,287
+"BRCA-only",5220,2610,1096,1321,2147,565,358,261
+"12-gene panel",10000,5000,1285,1486,2060,557,345,257
